@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style10.css">
+    <title>Challenge 10</title>
+</head>
+
+<body>
+    <!--The same as challenge 8 and 3-->
+    <!-- Hero Carousel -->
+    <header>
+        <div id="mySidebar" class="sidebar">
+            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div id="main">
+            <button class="openbtn" onclick="openNav()">&#9776; Open Sidebar</button>
+        </div>
+
+        <div class="slideshow-container">
+
+            <!-- Slide 1 -->
+            <div class="mySlides fade">
+
+                <div class="hero-content">
+                    <h2>HERO TITLE EXAMPLE</h2>
+                    <p>HERO SUB-TITLE DESCRIPTION</p>
+                </div>
+
+            </div>
+
+
+            <!-- Slide 2 -->
+            <div class="mySlides fade">
+
+                <div class="hero-content">
+                    <h2>SECOND HERO TITLE</h2>
+                    <p>ANOTHER SUB-TITLE DESCRIPTION</p>
+                </div>
+
+            </div>
+
+
+            <!-- Slide 3 -->
+            <div class="mySlides fade">
+
+                <div class="hero-content">
+                    <h2>THIRD HERO TITLE</h2>
+                    <p>ANOTHER SUB-TITLE DESCRIPTION</p>
+                </div>
+
+            </div>
+
+
+            <!-- Previous / Next -->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        </div>
+
+
+        <!-- Carousel dots -->
+        <div class="hero-dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="sub">
+            <h2>Living Sanctuaries & Creative Rhythms</h2>
+            <p>Immerse your senses in tranquil pavilions curated for unhurried contemplation, mineral rejuvenation,
+                and artisanal craft.
+            </p>
+        </div>
+
+
+        <div class="gallery-section">
+            <figure class="item-1">
+                <img src="a_serene_open_air_japanese_onsen_rotenburo_bath_carved_from_natural_volcanic.png">
+                <figcaption>
+                    <h3>Sugi Cedar Open-Air Rotenburo</h3>
+                    Hand-hewn from centuries-old fallen cedar trunks, submerged beside mossy volcanic boulders and
+                    cool mountain mists.
+                </figcaption>
+            </figure>
+
+            <figure class="item-2">
+                <img src="a_peaceful_traditional_japanese_artisan_studio_workshop_with_north_facing.png">
+                <figcaption>
+                    <h3>Cel & Gouache Atelier</h3>
+                    Equipped with hand-stretched Echizen washi paper, natural mineral pigments, and ergonomic
+                    drafting tables for illustrators.
+                </figcaption>
+            </figure>
+
+            <figure class="item-3">
+                <img src="traditional_japanese_sunken_hearth_irori_in_a_moody_timber_hall_glowing.png">
+                <figcaption>
+                    <h3>The Hearth & Kaiseki Hall</h3>
+                    Gather around sunken open firepits for charcoal-skewered sweetfish, gathered matsutake, and
+                    12-year fermented cedar miso broth.
+                </figcaption>
+            </figure>
+
+            <div class="content-section">
+                <section class="skill">
+                    <h2>Pure Mineral Springs</h2>
+                    <p>100% natural, unfiltered subterranean volcanic thermal water fed directly by the Hakone Owakudani
+                        thermal vein.
+                    </p>
+                </section>
+
+                <section class="skill">
+                    <h2>Artisan Atelier Studios</h2>
+                    <p>Seven individual woodblock, ink calligraphy, gouache, and acoustic quiet chambers bathed in soft
+                        northern forest light.
+                    </p>
+                </section>
+
+                <section class="skill">
+                    <h2>Seasonal Forest Kaiseki</h2>
+                    <p>Ten-course mountain-foraged botanical dinners roasted slowly over binchotan irori coals by
+                        culinary master Tanaka.
+                    </p>
+                </section>
+            </div>
+        </div>
+
+        <div class="gallery-section">
+            <!--Make big-->
+            <figure class="item-1">
+                <img src="a_serene_open_air_japanese_onsen_rotenburo_bath_carved_from_natural_volcanic.png">
+                <figcaption>
+                    <h3>Sugi Cedar Open-Air Rotenburo</h3>
+                    Hand-hewn from centuries-old fallen cedar trunks, submerged beside mossy volcanic boulders and
+                    cool mountain mists.
+                </figcaption>
+            </figure>
+
+
+            <figure class="item-2">
+                <img src="a_peaceful_traditional_japanese_artisan_studio_workshop_with_north_facing.png">
+                <figcaption>
+                    <h3>Cel & Gouache Atelier</h3>
+                    Equipped with hand-stretched Echizen washi paper, natural mineral pigments, and ergonomic
+                    drafting tables for illustrators.
+                </figcaption>
+            </figure>
+
+            <figure class="item-3">
+                <img src="traditional_japanese_sunken_hearth_irori_in_a_moody_timber_hall_glowing.png">
+                <figcaption>
+                    <h3>The Hearth & Kaiseki Hall</h3>
+                    Gather around sunken open firepits for charcoal-skewered sweetfish, gathered matsutake, and
+                    12-year fermented cedar miso broth.
+                </figcaption>
+            </figure>
+
+            <figure class="item-4">
+                <img src="a_traditional_japanese_moku_hanga_woodblock_printmaking_studio._a_carved_wild.png">
+                <figcaption>
+                    <h3>Moku-Hanga Woodblock Press</h3>
+                    Carve and hand-burnish relief prints using traditional bamboo-sheathed barens and deep cinnabar
+                    sumi ink formulations.
+                </figcaption>
+            </figure>
+
+            <figure class="item-5">
+                <img src="a_serene_japanese_moss_garden_tea_pavilion_with_open_sliding_shoji_doors.png">
+                <figcaption>
+                    <h3>Moss Garden Tea Pavilion</h3>
+                    Whisked morning matcha served with seasonal wagashi pastries while listening to the rhythmic
+                    cadence of cedar shishi-odoshi water flumes.
+                </figcaption>
+            </figure>
+
+            <figure class="item-6">
+                <img src="a_tranquil_outdoor_japanese_cedar_hot_spring_bath_at_twilight_under_an_indigo.png">
+                <figcaption>
+                    <h3>Stargazing Lantern Basin</h3>
+                    Individual aromatic cedar soak vessels exposed to the crisp night heavens, free from light
+                    pollution, illuminated solely by washi tallow candles.
+                </figcaption>
+            </figure>
+
+            <figure class="item-7">
+                <img src="a_tranquil_outdoor_japanese_cedar_hot_spring_bath_at_twilight_under_an_indigo.png">
+                <figcaption>
+                    <h3>Stargazing Lantern Basin</h3>
+                    Individual aromatic cedar soak vessels exposed to the crisp night heavens, free from light
+                    pollution, illuminated solely by washi tallow candles.
+                </figcaption>
+            </figure>
+        </div>
+
+    </main>
+</body>
+
+</html>
