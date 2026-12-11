@@ -77,6 +77,14 @@ h6 {
 
 body {
     background-color: #5d8c40;
+    color: #07120A;
+}
+
+.combination-mark{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 
 /*Sidebar menu*/
