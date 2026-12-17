@@ -10,12 +10,18 @@
 
 <body>
     <header>
-        <!--Logo and company name-->
-        <div class="combination-mark">
-            <h2>Logo</h2>
-            <h1>Company Name</h1>
-        </div>
+        <nav class="header-bar">
 
+            <div id="main">
+                <button class="openbtn" onclick="openNav()">&#9776;</button>
+            </div>
+
+            <!--Logo and company name-->
+            <div class="combination-mark">
+                <h2>Logo</h2>
+                <h1>Veloce Studio</h1>
+            </div>
+        </nav>
         <div id="mySidebar" class="sidebar">
             <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
             <a href="#">Home</a>
@@ -23,14 +29,9 @@
             <a href="#"></a>
         </div>
 
-        <div id="main">
-            <button class="openbtn" onclick="openNav()">&#9776; Open Sidebar</button>
-        </div>
-
-
         <div class="hero-section">
             <div class="slider-tabs">
-                <input type="radio" name="slider" id="slider1">
+                <input type="radio" name="slider" id="slider1" checked>
                 <input type="radio" name="slider" id="slider2">
                 <input type="radio" name="slider" id="slider3">
 
@@ -40,47 +41,65 @@
                     <label for="slider3"></label>
                 </div>
 
+                <!-- ONE single .hero-content wrapper for all 3 slides -->
                 <div class="hero-content">
+                    <!-- Slide 1 -->
                     <div class="hero-box slider1-bg">
                         <div class="content">
-                            <h1>Welcome</h1>
-                            <p class="desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit, sed! Quo
-                                minima nam amet exercitationem totam praesentium optio architecto voluptatibus est
-                                facere. Dicta ducimus, quam est ea neque quibusdam. Libero.</p>
-                            <video controls>
-                                <source src="" type="video/mp4">
-                                <source src="" type="video/ogg">
-                                Your browser does not support HTML video.
-                            </video>
-                            <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            <div class="hero-text">
+                                <p class="desc">Precision 3D motion capture and aero bike fitting tailored to
+                                    your anatomy.</p>
+                                <h1>BUILT FOR THE OPEN PASS</h1>
+                                <button class="hero-btn">Book a Fit</button>
+                            </div>
+                            <div class="hero-media">
+                                <video controls>
+                                    <source src="" type="video/mp4">
+                                    <source src="" type="video/ogg">
+                                    Your browser does not support HTML video.
+                                </video>
+                                <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            </div>
                         </div>
                     </div>
+
+                    <!-- Slide 2 -->
                     <div class="hero-box slider2-bg">
                         <div class="content">
-                            <h1>Welcome</h1>
-                            <p class="desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit, sed! Quo
-                                minima nam amet exercitationem totam praesentium optio architecto voluptatibus est
-                                facere. Dicta ducimus, quam est ea neque quibusdam. Libero.</p>
-                            <video controls>
-                                <source src="" type="video/mp4">
-                                <source src="" type="video/ogg">
-                                Your browser does not support HTML video.
-                            </video>
-                            <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            <div class="hero-text">
+                                <p class="desc">Precision 3D motion capture and aero bike fitting tailored to
+                                    your anatomy.</p>
+                                <h1>BUILT FOR THE OPEN PASS</h1>
+                                <button class="hero-btn">Book a Fit</button>
+                            </div>
+                            <div class="hero-media">
+                                <video controls>
+                                    <source src="" type="video/mp4">
+                                    <source src="" type="video/ogg">
+                                    Your browser does not support HTML video.
+                                </video>
+                                <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            </div>
                         </div>
                     </div>
+
+                    <!-- Slide 3 -->
                     <div class="hero-box slider3-bg">
                         <div class="content">
-                            <h1>Welcome</h1>
-                            <p class="desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit, sed! Quo
-                                minima nam amet exercitationem totam praesentium optio architecto voluptatibus est
-                                facere. Dicta ducimus, quam est ea neque quibusdam. Libero.</p>
-                            <video controls>
-                                <source src="" type="video/mp4">
-                                <source src="" type="video/ogg">
-                                Your browser does not support HTML video.
-                            </video>
-                            <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            <div class="hero-text">
+                                <p class="desc">Precision 3D motion capture and aero bike fitting tailored to
+                                    your anatomy.</p>
+                                <h1>BUILT FOR THE OPEN PASS</h1>
+                                <button class="hero-btn">Book a Fit</button>
+                            </div>
+                            <div class="hero-media">
+                                <video controls>
+                                    <source src="" type="video/mp4">
+                                    <source src="" type="video/ogg">
+                                    Your browser does not support HTML video.
+                                </video>
+                                <p>Video courtesy of <a href="" target="_blank"></a></p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -92,32 +111,32 @@
             <!--first section-->
             <div class="advantage-section">
                 <h2>Advantages</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis esse minus sapiente, accusamus
-                    libero iure fugiat iusto soluta, repellendus totam quibusdam debitis qui commodi cum vitae nulla
-                    quae dicta tempore.</p>
+                <p>Motion-capture kinematics, laser-guided cockpit alignment, and pressure-mapped saddle turning built
+                    around how you ride.</p>
                 <div class="advantage-img">
                     <img src="C:\Users\terro\OneDrive\Pictures\Screenshots\Screenshot 2026-12-09 101449.png" alt="">
                     <img src="C:\Users\terro\OneDrive\Pictures\Screenshots\Screenshot 2026-12-09 101449.png" alt="">
                     <img src="C:\Users\terro\OneDrive\Pictures\Screenshots\Screenshot 2026-12-09 101449.png" alt="">
                 </div>
-                <button>Button</button>
+                <button class="advantage-btn">See fit process</button>
             </div>
 
             <div class="layout">
                 <div class="layout-heading">
-                    <h2>Content heading</h2>
-                    <p>this is a section that will allow you to highlight main aspects of what you are or offer</p>
+                    <h2>PRECISION FIT, ZERO DRAG</h2>
+                    <p>Every rider generates a unique aerodynamic signature. we map yours before cutting a single panel.
+                    </p>
                 </div>
                 <div class="layout-container">
 
                     <section class="column">
-                        <h2>Content heading</h2>
-                        <p>this is a section that will allow you to highlight main aspects of what you are or offer</p>
+                        <h2>0.22 CdA</h2>
+                        <p>Measured drag savings across coastal crosswinds.</p>
                     </section>
 
                     <section class="column">
-                        <h2>Content heading</h2>
-                        <p>this is a section that will allow you to highlight main aspects of what you are or offer</p>
+                        <h2>3D Motion</h2>
+                        <p>Sub-millimeter saddle and cleat calibration.</p>
                     </section>
 
                     <img src="" alt="">
@@ -137,9 +156,8 @@
                     <div class="features-right">
                         <div class="feature-heading">
                             <h2>Features</h2>
-                            <p>try and make it interesting so that people ingage with your bottom page, this is usually
-                                the part of the website people decide to croll back up due to not finding things quickly
-                                on your website</p>
+                            <p>From laser cleat calibration to saddle pressure mapping and cockpit reach tuning, every
+                                milimeter is dialed for power and comfort.</p>
                         </div>
 
                         <div class="features-right-images">
@@ -160,16 +178,12 @@
     </main>
 
     <script>
-        /* Set the width of the sidebar to 250px and the left margin of the page content to 250px */
         function openNav() {
             document.getElementById("mySidebar").style.width = "250px";
-            document.getElementById("main").style.marginLeft = "250px";
         }
 
-        /* Set the width of the sidebar to 0 and the left margin of the page content to 0 */
         function closeNav() {
             document.getElementById("mySidebar").style.width = "0";
-            document.getElementById("main").style.marginLeft = "0";
         }
     </script>
 </body>
