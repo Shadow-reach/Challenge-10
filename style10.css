@@ -357,10 +357,19 @@ h2 {
     display: flex;
     justify-content: start;
 }
-
+.layout-container img{
+    position: relative;
+    left: 100px;
+    bottom: 100px;
+    width: 450px;
+    height: 450px;
+}
 .column {
     text-align: start;
+    padding: 30px;
+    margin: 10px;
 }
+
 
 .column p {
     padding: 10px;
