@@ -1,5 +1,4 @@
-
-    /* 1. Use a more-intuitive box-sizing model */
+/* 1. Use a more-intuitive box-sizing model */
     *,
     *::before,
     *::after {
@@ -108,7 +107,15 @@
 
     .combination-mark h1 {
       font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+      font-weight: 700;
       color: #ffffff;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    video:focus-visible {
+      outline: 3px solid #93C5FD;
+      outline-offset: 3px;
     }
 
     /* Sidebar menu */
@@ -156,20 +163,34 @@
       right: 16px;
       font-size: 28px;
       padding: 4px 10px;
+      background: transparent;
+      border: none;
+      color: #262626;
+      cursor: pointer;
     }
 
     /* Hero section */
     .hero-section {
       background-color: #133772;
-      min-height: 618px;
+      min-height: 716px;
       width: 100%;
       position: relative;
       overflow: hidden;
     }
 
     .slider-tabs input {
-      visibility: hidden;
-      display: none;
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+      pointer-events: none;
+    }
+
+    .slider-tabs input:focus-visible ~ .labels {
+      outline: 3px solid #93C5FD;
+      outline-offset: 6px;
+      border-radius: 999px;
     }
 
     .slider-tabs input:nth-child(1):checked ~ .labels label:nth-child(1),
@@ -219,7 +240,7 @@
     }
 
     .hero-content .hero-box {
-      min-height: 618px;
+      min-height: 716px;
       width: calc(100% / 3);
       flex-shrink: 0;
       display: flex;
@@ -554,5 +575,15 @@
       .features-right-images,
       .features-bottom {
         gap: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-content,
+      .sidebar,
+      .labels label,
+      .hero-btn,
+      .advantage-btn {
+        transition: none;
       }
     }
